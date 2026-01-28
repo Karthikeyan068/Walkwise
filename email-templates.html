@@ -1,0 +1,217 @@
+<!-- WalkWise Professional Email Templates -->
+<!-- Copy these templates to your Supabase Dashboard > Authentication > Email Templates -->
+
+<!-- 1. SIGNUP CONFIRMATION EMAIL -->
+<!-- Use this for: Confirm signup template -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to WalkWise - Verify Your Account</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; background-color: #f8fafc; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); padding: 40px 30px; text-align: center; }
+        .logo { color: #ffffff; font-size: 28px; font-weight: bold; margin-bottom: 10px; }
+        .header-text { color: #e0e7ff; font-size: 16px; }
+        .content { padding: 40px 30px; }
+        .welcome-title { color: #1f2937; font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+        .message { color: #4b5563; font-size: 16px; line-height: 1.6; margin-bottom: 30px; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%); color: #ffffff; text-decoration: none; padding: 16px 32px; border-radius: 8px; font-weight: 600; font-size: 16px; margin: 20px 0; }
+        .cta-button:hover { background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%); }
+        .features { background-color: #f8fafc; padding: 30px; border-radius: 8px; margin: 30px 0; }
+        .feature { display: flex; align-items: center; margin-bottom: 15px; }
+        .feature-icon { color: #3b82f6; margin-right: 12px; font-size: 18px; }
+        .footer { background-color: #f1f5f9; padding: 30px; text-align: center; color: #64748b; font-size: 14px; }
+        .social-links { margin: 20px 0; }
+        .social-links a { color: #64748b; text-decoration: none; margin: 0 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">👟 WalkWise</div>
+            <div class="header-text">Premium Insoles for Every Step</div>
+        </div>
+        
+        <div class="content">
+            <h1 class="welcome-title">Welcome to WalkWise!</h1>
+            
+            <p class="message">
+                Thank you for joining WalkWise, your trusted partner for premium foot insoles. We're excited to help you find the perfect insoles for your unique foot type.
+            </p>
+            
+            <p class="message">
+                To get started and secure your account, please verify your email address by clicking the button below:
+            </p>
+            
+            <div style="text-align: center;">
+                <a href="{{ .ConfirmationURL }}" class="cta-button">Verify My Account</a>
+            </div>
+            
+            <div class="features">
+                <h3 style="color: #1f2937; margin-bottom: 20px;">What's waiting for you:</h3>
+                <div class="feature">
+                    <span class="feature-icon">🔍</span>
+                    <span>AI-powered foot analysis for personalized recommendations</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🛒</span>
+                    <span>Premium insoles for flat, medium, and high arches</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">📦</span>
+                    <span>Fast shipping and real-time order tracking</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💳</span>
+                    <span>Secure payments with multiple payment options</span>
+                </div>
+            </div>
+            
+            <p class="message">
+                If you didn't create an account with WalkWise, please ignore this email or contact our support team.
+            </p>
+            
+            <p style="color: #6b7280; font-size: 14px; margin-top: 30px;">
+                <strong>Having trouble?</strong> If the button doesn't work, copy and paste this link into your browser:<br>
+                <a href="{{ .ConfirmationURL }}" style="color: #3b82f6; word-break: break-all;">{{ .ConfirmationURL }}</a>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p><strong>WalkWise</strong> - Step into comfort with confidence</p>
+            <div class="social-links">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="#">Contact Support</a>
+            </div>
+            <p>© 2024 WalkWise. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- 2. PASSWORD RESET EMAIL -->
+<!-- Use this for: Reset password template -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Your WalkWise Password</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; background-color: #f8fafc; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); padding: 40px 30px; text-align: center; }
+        .logo { color: #ffffff; font-size: 28px; font-weight: bold; margin-bottom: 10px; }
+        .header-text { color: #fecaca; font-size: 16px; }
+        .content { padding: 40px 30px; }
+        .title { color: #1f2937; font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+        .message { color: #4b5563; font-size: 16px; line-height: 1.6; margin-bottom: 30px; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); color: #ffffff; text-decoration: none; padding: 16px 32px; border-radius: 8px; font-weight: 600; font-size: 16px; margin: 20px 0; }
+        .security-notice { background-color: #fef3c7; border-left: 4px solid #f59e0b; padding: 20px; margin: 30px 0; border-radius: 4px; }
+        .footer { background-color: #f1f5f9; padding: 30px; text-align: center; color: #64748b; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🔐 WalkWise</div>
+            <div class="header-text">Password Reset Request</div>
+        </div>
+        
+        <div class="content">
+            <h1 class="title">Reset Your Password</h1>
+            
+            <p class="message">
+                We received a request to reset the password for your WalkWise account. If you made this request, click the button below to create a new password:
+            </p>
+            
+            <div style="text-align: center;">
+                <a href="{{ .ConfirmationURL }}" class="cta-button">Reset My Password</a>
+            </div>
+            
+            <div class="security-notice">
+                <h4 style="color: #92400e; margin: 0 0 10px 0;">🛡️ Security Notice</h4>
+                <p style="color: #92400e; margin: 0; font-size: 14px;">
+                    This password reset link will expire in 1 hour for your security. If you didn't request this reset, please ignore this email and your password will remain unchanged.
+                </p>
+            </div>
+            
+            <p class="message">
+                For your account security, we recommend choosing a strong password that includes a mix of letters, numbers, and special characters.
+            </p>
+            
+            <p style="color: #6b7280; font-size: 14px; margin-top: 30px;">
+                <strong>Having trouble?</strong> Copy and paste this link into your browser:<br>
+                <a href="{{ .ConfirmationURL }}" style="color: #dc2626; word-break: break-all;">{{ .ConfirmationURL }}</a>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p><strong>WalkWise Security Team</strong></p>
+            <p>If you need help, contact our support team immediately.</p>
+            <p>© 2024 WalkWise. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- 3. EMAIL CHANGE CONFIRMATION -->
+<!-- Use this for: Change email address template -->
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Your New Email Address - WalkWise</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; background-color: #f8fafc; }
+        .container { max-width: 600px; margin: 0 auto; background-color: #ffffff; }
+        .header { background: linear-gradient(135deg, #059669 0%, #047857 100%); padding: 40px 30px; text-align: center; }
+        .logo { color: #ffffff; font-size: 28px; font-weight: bold; margin-bottom: 10px; }
+        .header-text { color: #a7f3d0; font-size: 16px; }
+        .content { padding: 40px 30px; }
+        .title { color: #1f2937; font-size: 24px; font-weight: bold; margin-bottom: 20px; }
+        .message { color: #4b5563; font-size: 16px; line-height: 1.6; margin-bottom: 30px; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #059669 0%, #047857 100%); color: #ffffff; text-decoration: none; padding: 16px 32px; border-radius: 8px; font-weight: 600; font-size: 16px; margin: 20px 0; }
+        .footer { background-color: #f1f5f9; padding: 30px; text-align: center; color: #64748b; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">✉️ WalkWise</div>
+            <div class="header-text">Email Address Update</div>
+        </div>
+        
+        <div class="content">
+            <h1 class="title">Confirm Your New Email</h1>
+            
+            <p class="message">
+                You've requested to change your email address for your WalkWise account. To complete this change and ensure account security, please confirm your new email address:
+            </p>
+            
+            <div style="text-align: center;">
+                <a href="{{ .ConfirmationURL }}" class="cta-button">Confirm New Email</a>
+            </div>
+            
+            <p class="message">
+                Once confirmed, this will become your new login email for WalkWise. All future communications will be sent to this address.
+            </p>
+            
+            <p style="color: #6b7280; font-size: 14px; margin-top: 30px;">
+                <strong>Having trouble?</strong> Copy and paste this link into your browser:<br>
+                <a href="{{ .ConfirmationURL }}" style="color: #059669; word-break: break-all;">{{ .ConfirmationURL }}</a>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p><strong>WalkWise Account Team</strong></p>
+            <p>© 2024 WalkWise. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
