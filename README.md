@@ -1,6 +1,6 @@
 # WalkWise - Premium Insoles E-commerce Platform
 
-WalkWise is a comprehensive e-commerce platform specializing in premium insoles for different foot types. The platform features AI-powered foot analysis, secure payments via Razorpay, real-time order tracking with BlueDart, and a complete admin dashboard.
+WalkWise is a comprehensive e-commerce platform specializing in premium insoles for different foot types. The platform features AI-powered foot analysis, secure payments via Razorpay and a complete admin dashboard.
 
 ## Features
 
